@@ -102,13 +102,22 @@ Results (metrics, confusion matrices, communication cost) are saved in `results/
 If you use any part of this repository (code, data, or results) in your research, please cite the associated paper:
 
 
-@article{alotaibi2026hfl_vanet,
-  title  = {Privacy-Preserving Misbehavior Detection in Vehicular Ad Hoc Networks Using Horizontal Federated Learning: An Empirical Ablation Study of Data Heterogeneity, Aggregation Strategies, and Client Dropout},
-  author = {Al-Otaibi, Muradi and Felemban, Muhamad},
-  journal = {AI},
-  year   = {2026},
-  doi    = {10.3390/ai1010000},
-  url    = {https://doi.org/10.3390/ai1010000},
-  note   = {Accepted 27 November 2026}
-}
+## Citation
 
+If you use this code or build on this work, please cite our paper:
+
+> Al-Otaibi, M., & Felemban, M. (2026). Privacy-Preserving Misbehavior Detection in Vehicular Ad Hoc Networks Using Horizontal Federated Learning: An Empirical Ablation Study of Data Heterogeneity, Aggregation Strategies, and Client Dropout. *AI*. https://doi.org/10.3390/ai1010000
+
+[![DOI](https://img.shields.io/badge/DOI-10.3390%2Fai1010000-blue)](https://doi.org/10.3390/ai1010000)
+
+```bibtex
+@article{alotaibi2026hfl_vanet,
+  title   = {Privacy-Preserving Misbehavior Detection in Vehicular Ad Hoc Networks Using Horizontal Federated Learning: An Empirical Ablation Study of Data Heterogeneity, Aggregation Strategies, and Client Dropout},
+  author  = {Al-Otaibi, Muradi and Felemban, Muhamad},
+  journal = {AI},
+  year    = {2026},
+  doi     = {10.3390/ai1010000},
+  url     = {https://doi.org/10.3390/ai1010000},
+  note    = {Accepted 27 November 2026}
+}
+```
