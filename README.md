@@ -101,13 +101,14 @@ Results (metrics, confusion matrices, communication cost) are saved in `results/
 
 If you use any part of this repository (code, data, or results) in your research, please cite the associated paper:
 
-```bibtex
+
 @article{alotaibi2026hfl_vanet,
   title  = {Privacy-Preserving Misbehavior Detection in Vehicular Ad Hoc Networks Using Horizontal Federated Learning: An Empirical Ablation Study of Data Heterogeneity, Aggregation Strategies, and Client Dropout},
   author = {Al-Otaibi, Muradi and Felemban, Muhamad},
+  journal = {AI},
   year   = {2026},
-  note   = {Submitted for publication}
+  doi    = {10.3390/ai1010000},
+  url    = {https://doi.org/10.3390/ai1010000},
+  note   = {Accepted 27 November 2026}
 }
-```
-
 
